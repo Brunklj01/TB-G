@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Lens — Por Estilo Visual</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- NAVEGAÇÃO -->
+  <nav>
+    <a href="index.html" class="nav-logo"></a>
+    <div class="nav-links">
+      <a href="index.html">Início</a>
+      <a href="tipos.html" class="active">Tipos</a>
+    </div>
+  </nav>
+
+  <main class="tipos-page">
+  <!-- BOTÃO VOLTAR -->
+  <div class="back-bar">
+    <a href="tipos.html" class="btn-ver back-btn">&larr; Voltar</a>
+  </div>
+
+
+    <div class="tipos-header">
+      <h1>Por Estilo Visual</h1>
+      <p>Descobre os diferentes estilos visuais na fotografia.</p>
+    </div>
+
+    <!-- 01 — Preto e Branco -->
+    <div class="tipo-block">
+      <div class="tipo-photo" style="background-image: url('https://res.cloudinary.com/dpodm97yf/image/upload/v1779013577/olho-pb_wykr1j.jpg');"></div>
+      <div class="tipo-content">
+        <span class="tipo-number">01 &mdash; Preto e Branco</span>
+        <h3>Preto e<br>branco</h3>
+        <p>Foca-se em contraste, textura e luz, eliminando a cor para revelar a essência da imagem.</p>
+      </div>
+    </div>
+    <!-- 02 — Fine Art -->
+    <div class="tipo-block">
+      <div class="tipo-photo" style="background-image: url('https://res.cloudinary.com/dpodm97yf/image/upload/v1779013695/ruteraposo_modelcall_160219-1355_xnwoiu.jpg');"></div>
+      <div class="tipo-content">
+        <span class="tipo-number">02 &mdash; Fine Art</span>
+        <h3>Fine art</h3>
+        <p>Imagens com intenção artística, muitas vezes conceptuais e pensadas como obras de arte.</p>
+      </div>
+    </div>
+    <!-- 03 — Minimalista -->
+    <div class="tipo-block">
+      <div class="tipo-photo" style="background-image: url('https://res.cloudinary.com/dpodm97yf/image/upload/v1779013577/1366_2000_ljl1el.jpg');"></div>
+      <div class="tipo-content">
+        <span class="tipo-number">03 &mdash; Minimalista</span>
+        <h3>Minimalista</h3>
+        <p>Composições simples com poucos elementos, valorizando o espaço vazio e a clareza visual.</p>
+      </div>
+    </div>
+    <!-- 04 — Documental -->
+    <div class="tipo-block">
+      <div class="tipo-photo" style="background-image: url('https://res.cloudinary.com/dpodm97yf/image/upload/v1779013692/01_fotografo-casamento-lisboa-1024x683_wkhlyb.jpg');"></div>
+      <div class="tipo-content">
+        <span class="tipo-number">04 &mdash; Documental</span>
+        <h3>Documental</h3>
+        <p>Regista a realidade tal como ela é, sem encenação — pura autenticidade em cada frame.</p>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <p class="footer-label">Trabalho realizado por</p>
+    <div class="footer-names">
+      <span>Bruno Dias</span>
+      <span>Francisco Fernandes</span>
+      <span>Stephanie Machado</span>
+    </div>
+  </footer>
+
+  <button id="scrollTop" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Voltar ao topo">&#8593;</button>
+
+  <script>
+    const btn = document.getElementById('scrollTop');
+    window.addEventListener('scroll', () => {
+      btn.classList.toggle('visible', window.scrollY > 300);
+    });
+  </script>
+
+</body>
+</html>

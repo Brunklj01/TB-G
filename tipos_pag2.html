@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Lens — Por Tipo de Pessoa</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- NAVEGAÇÃO -->
+  <nav>
+    <a href="index.html" class="nav-logo"></a>
+    <div class="nav-links">
+      <a href="index.html">Início</a>
+      <a href="tipos.html" class="active">Tipos</a>
+    </div>
+  </nav>
+
+  <main class="tipos-page">
+  <!-- BOTÃO VOLTAR -->
+  <div class="back-bar">
+    <a href="tipos.html" class="btn-ver back-btn">&larr; Voltar</a>
+  </div>
+
+
+    <div class="tipos-header">
+      <h1>Por Tipo de Pessoa</h1>
+      <p>Fotografia centrada nas pessoas e nas suas histórias.</p>
+    </div>
+
+    <!-- 01 — Retrato -->
+    <div class="tipo-block">
+      <div class="tipo-photo" style="background-image: url('https://res.cloudinary.com/dpodm97yf/image/upload/v1779013795/media_19eaf89ab2259ef98af0d257570b1d85fcfa55a5f_uj3x0a.jpg');"></div>
+      <div class="tipo-content">
+        <span class="tipo-number">01 &mdash; Retrato</span>
+        <h3>Retrato</h3>
+        <p>Fotografia de pessoas, individuais ou em grupo, capturando personalidade e emoção.</p>
+      </div>
+    </div>
+    <!-- 02 — Moda -->
+    <div class="tipo-block">
+      <div class="tipo-photo" style="background-image: url('https://res.cloudinary.com/dpodm97yf/image/upload/v1779013956/media_148f674a3107e4204657361a43c9ad26383f4606e_cmrd3f.png');"></div>
+      <div class="tipo-content">
+        <span class="tipo-number">02 &mdash; Moda</span>
+        <h3>Moda</h3>
+        <p>Roupas, editoriais e campanhas — a fotografia ao serviço do estilo e da identidade visual.</p>
+      </div>
+    </div>
+    <!-- 03 — Casamentos e Eventos -->
+    <div class="tipo-block">
+      <div class="tipo-photo" style="background-image: url('https://res.cloudinary.com/dpodm97yf/image/upload/v1779013798/pezinhos_de_la-332_ub5utb.jpg');"></div>
+      <div class="tipo-content">
+        <span class="tipo-number">03 &mdash; Casamentos e Eventos</span>
+        <h3>Casamentos<br>e eventos</h3>
+        <p>Cerimónias, festas e celebrações — momentos únicos que merecem ser eternizados.</p>
+      </div>
+    </div>
+    <!-- 04 — Lifestyle -->
+    <div class="tipo-block">
+      <div class="tipo-photo" style="background-image: url('https://res.cloudinary.com/dpodm97yf/image/upload/v1779013957/unnamed_fmxhk4.jpg');"></div>
+      <div class="tipo-content">
+        <span class="tipo-number">04 &mdash; Lifestyle</span>
+        <h3>Lifestyle</h3>
+        <p>Momentos do dia a dia com aparência natural, autênticos e cheios de vida.</p>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <p class="footer-label">Trabalho realizado por</p>
+    <div class="footer-names">
+      <span>Bruno Dias</span>
+      <span>Francisco Fernandes</span>
+      <span>Stephanie Machado</span>
+    </div>
+  </footer>
+
+  <button id="scrollTop" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Voltar ao topo">&#8593;</button>
+
+  <script>
+    const btn = document.getElementById('scrollTop');
+    window.addEventListener('scroll', () => {
+      btn.classList.toggle('visible', window.scrollY > 300);
+    });
+  </script>
+
+</body>
+</html>

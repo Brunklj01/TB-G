@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Lens — Tipos de Fotografia</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- NAVEGAÇÃO -->
+  <nav>
+    <a href="index.html" class="nav-logo"></a>
+    <div class="nav-links">
+      <a href="index.html">Início</a>
+      <a href="tipos.html" class="active">Tipos</a>
+    </div>
+  </nav>
+
+  <!-- CONTEÚDO PRINCIPAL -->
+  <main class="tipos-page">
+
+    <!-- CABEÇALHO -->
+    <div class="tipos-header">
+      <h1>Tipos de fotografia</h1>
+      <p>Explora cada estilo e descobre o que te inspira.</p>
+    </div>
+
+    <!-- 01 — ESTILO VISUAL -->
+    <div class="tipo-block">
+      <div class="tipo-photo" style="background-image: url('https://images.unsplash.com/photo-1554048612-b6a482bc67e5?w=900&auto=format&fit=crop&q=80');"></div>
+      <div class="tipo-content">
+        <span class="tipo-number">01 — Estilo Visual</span>
+        <h3>Estilo<br>visual</h3>
+        <p>Foca-se em formas como a imagem é produzida: iluminação, composição e estética.</p>
+        <a href="tipos_pag1.html" target="_blank" class="btn-ver">Clique par ver &rarr;</a>
+      </div>
+    </div>
+
+    <!-- 02 — PESSOAS -->
+    <div class="tipo-block">
+      <div class="tipo-photo" style="background-image: url('https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=900&auto=format&fit=crop&q=80');"></div>
+      <div class="tipo-content">
+        <span class="tipo-number">02 — Pessoas</span>
+        <h3>Pessoas</h3>
+        <p>Foca em capturar emoções, expressões e momentos humanos.</p>
+        <a href="tipos_pag2.html" target="_blank" class="btn-ver">Clique par ver &rarr;</a>
+      </div>
+    </div>
+
+    <!-- 03 — TEMA ESPECÍFICO -->
+    <div class="tipo-block">
+      <div class="tipo-photo" style="background-image: url('https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=900&auto=format&fit=crop&q=80');"></div>
+      <div class="tipo-content">
+        <span class="tipo-number">03 — Tema Específico</span>
+        <h3>Tema<br>específico</h3>
+        <p>Foca em temas como natureza, paisagens, arquitetura, esportes, desafios...</p>
+        <a href="tipos_pag3.html" target="_blank" class="btn-ver">Clique par ver &rarr;</a>
+      </div>
+    </div>
+
+    <!-- 04 — AMBIENTE -->
+    <div class="tipo-block">
+      <div class="tipo-photo" style="background-image: url('https://images.unsplash.com/photo-1501854140801-50d01698950b?w=900&auto=format&fit=crop&q=80');"></div>
+      <div class="tipo-content">
+        <span class="tipo-number">04 — Ambiente</span>
+        <h3>Ambiente</h3>
+        <p>Foca em ambientes onde o espaço e/ou a fotografia transmite emoções e sensações únicas.</p>
+        <a href="tipos_pag4.html" target="_blank" class="btn-ver">Clique par ver &rarr;</a>
+      </div>
+    </div>
+
+    <!-- 05 — PROFISSIONAL -->
+    <div class="tipo-block">
+      <div class="tipo-photo" style="background-image: url('https://res.cloudinary.com/dpodm97yf/image/upload/v1779013427/RTP04-730x548_e9bx7i.jpg');"></div>
+      <div class="tipo-content">
+        <span class="tipo-number">05 — Profissional</span>
+        <h3>Profissional</h3>
+        <p>Foca-se no objetivo da fotografia: vender, criar, dar vida a marcas e produtos.</p>
+        <a href="tipos_pag5.html" target="_blank" class="btn-ver">Clique par ver &rarr;</a>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <p class="footer-label">Trabalho realizado por</p>
+    <div class="footer-names">
+      <span>Bruno Dias</span>
+      <span>Francisco Fernandes</span>
+      <span>Stephanie Machado</span>
+    </div>
+  </footer>
+
+  <!-- SCROLL TO TOP -->
+  <button id="scrollTop" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Voltar ao topo">↑</button>
+
+  <script>
+    const btn = document.getElementById('scrollTop');
+    window.addEventListener('scroll', () => {
+      btn.classList.toggle('visible', window.scrollY > 300);
+    });
+  </script>
+
+</body>
+</html>

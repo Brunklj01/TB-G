@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Lens — Desporto</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- NAVEGAÇÃO -->
+  <nav>
+    <a href="index.html" class="nav-logo"></a>
+    <div class="nav-links">
+      <a href="index.html">Início</a>
+      <a href="tipos.html" class="active">Tipos</a>
+    </div>
+  </nav>
+
+  <main class="tipos-page">
+  <!-- BOTÃO VOLTAR -->
+  <div class="back-bar">
+    <a href="tipos.html" class="btn-ver back-btn">&larr; Voltar</a>
+  </div>
+
+
+    <div class="tipos-header">
+      <h1>Desporto</h1>
+      <p>A fotografia de desporto captura ação, emoção e determinação em frações de segundo.</p>
+    </div>
+
+    <!-- 01 — Ação e Movimento -->
+    <div class="tipo-block">
+      <div class="tipo-photo" style="background-image: url('https://res.cloudinary.com/dpodm97yf/image/upload/v1779014448/hd-wallpapers-sports-wallpaper-swimming-latest-4096x2743-wallpaper_iyfbyh.jpg');"></div>
+      <div class="tipo-content">
+        <span class="tipo-number">01 &mdash; Ação e Movimento</span>
+        <h3>Ação e<br>movimento</h3>
+        <p>Congela o instante perfeito — sprints, saltos, remates — onde tudo acontece num piscar de olhos.</p>
+      </div>
+    </div>
+    <!-- 02 — Competição -->
+    <div class="tipo-block">
+      <div class="tipo-photo" style="background-image: url('https://res.cloudinary.com/dpodm97yf/image/upload/v1779014544/ss_61325ba2f82ce3471.width-1000.bgcolor-000.format-webp_cfnojb.webp');"></div>
+      <div class="tipo-content">
+        <span class="tipo-number">02 &mdash; Competição</span>
+        <h3>Competição</h3>
+        <p>A tensão da rivalidade, a concentração dos atletas e o drama das grandes decisões.</p>
+      </div>
+    </div>
+    <!-- 03 — Emoção -->
+    <div class="tipo-block">
+      <div class="tipo-photo" style="background-image: url('https://res.cloudinary.com/dpodm97yf/image/upload/v1779014693/1024_nbsezb.webp');"></div>
+      <div class="tipo-content">
+        <span class="tipo-number">03 &mdash; Emoção</span>
+        <h3>Emoção</h3>
+        <p>Vitórias, derrotas, lágrimas e celebrações — o lado humano do desporto em estado puro.</p>
+      </div>
+    </div>
+    <!-- 04 — Aventura -->
+    <div class="tipo-block">
+      <div class="tipo-photo" style="background-image: url('https://res.cloudinary.com/dpodm97yf/image/upload/v1779014820/2023-08-06-14-42-09-1344x753_yzsqdo.jpg');"></div>
+      <div class="tipo-content">
+        <span class="tipo-number">04 &mdash; Aventura</span>
+        <h3>Aventura &<br>extremo</h3>
+        <p>Surf, escalada, ski, parkour — desportos radicais onde o risco é parte do espetáculo.</p>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <p class="footer-label">Trabalho realizado por</p>
+    <div class="footer-names">
+      <span>Bruno Dias</span>
+      <span>Francisco Fernandes</span>
+      <span>Stephanie Machado</span>
+    </div>
+  </footer>
+
+  <button id="scrollTop" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Voltar ao topo">&#8593;</button>
+
+  <script>
+    const btn = document.getElementById('scrollTop');
+    window.addEventListener('scroll', () => {
+      btn.classList.toggle('visible', window.scrollY > 300);
+    });
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Lens — Por Ambiente</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- NAVEGAÇÃO -->
+  <nav>
+    <a href="index.html" class="nav-logo"></a>
+    <div class="nav-links">
+      <a href="index.html">Início</a>
+      <a href="tipos.html" class="active">Tipos</a>
+    </div>
+  </nav>
+
+  <main class="tipos-page">
+  <!-- BOTÃO VOLTAR -->
+  <div class="back-bar">
+    <a href="tipos.html" class="btn-ver back-btn">&larr; Voltar</a>
+  </div>
+
+
+    <div class="tipos-header">
+      <h1>Por Ambiente</h1>
+      <p>O espaço como protagonista — ambientes que contam histórias.</p>
+    </div>
+
+    <!-- 01 — Urbana / Street -->
+    <div class="tipo-block">
+      <div class="tipo-photo" style="background-image: url('https://res.cloudinary.com/dpodm97yf/image/upload/v1779014275/fotografia-urbana-6-dicas-para-voce-se-aprimorar-nesse-estilo_yets4s.jpg');"></div>
+      <div class="tipo-content">
+        <span class="tipo-number">01 &mdash; Urbana / Street</span>
+        <h3>Urbana &<br>street</h3>
+        <p>Vida nas ruas, momentos espontâneos — a cidade como palco da humanidade.</p>
+      </div>
+    </div>
+    <!-- 02 — Arquitetura -->
+    <div class="tipo-block">
+      <div class="tipo-photo" style="background-image: url('https://res.cloudinary.com/dpodm97yf/image/upload/v1779014305/espanha-arquitetura_6741_1024x768_cpleuw.jpg');"></div>
+      <div class="tipo-content">
+        <span class="tipo-number">02 &mdash; Arquitetura</span>
+        <h3>Arquitetura</h3>
+        <p>Edifícios, interiores e design — a geometria e a beleza construída pelo ser humano.</p>
+      </div>
+    </div>
+    <!-- 03 — Viagem -->
+    <div class="tipo-block">
+      <div class="tipo-photo" style="background-image: url('https://res.cloudinary.com/dpodm97yf/image/upload/v1779014410/Como-tirar-boas-fotos-de-viagem-25_vmyqht.jpg');"></div>
+      <div class="tipo-content">
+        <span class="tipo-number">03 &mdash; Viagem</span>
+        <h3>Viagem</h3>
+        <p>Culturas, locais e experiências pelo mundo — fotografia como diário de exploração.</p>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <p class="footer-label">Trabalho realizado por</p>
+    <div class="footer-names">
+      <span>Bruno Dias</span>
+      <span>Francisco Fernandes</span>
+      <span>Stephanie Machado</span>
+    </div>
+  </footer>
+
+  <button id="scrollTop" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Voltar ao topo">&#8593;</button>
+
+  <script>
+    const btn = document.getElementById('scrollTop');
+    window.addEventListener('scroll', () => {
+      btn.classList.toggle('visible', window.scrollY > 300);
+    });
+  </script>
+
+</body>
+</html>

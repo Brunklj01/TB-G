@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Lens — Por Tema Específico</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- NAVEGAÇÃO -->
+  <nav>
+    <a href="index.html" class="nav-logo"></a>
+    <div class="nav-links">
+      <a href="index.html">Início</a>
+      <a href="tipos.html" class="active">Tipos</a>
+    </div>
+  </nav>
+
+  <main class="tipos-page">
+  <!-- BOTÃO VOLTAR -->
+  <div class="back-bar">
+    <a href="tipos.html" class="btn-ver back-btn">&larr; Voltar</a>
+  </div>
+
+
+    <div class="tipos-header">
+      <h1>Por Tema Específico</h1>
+      <p>Fotografia especializada num tema concreto do mundo à nossa volta.</p>
+    </div>
+
+    <!-- 01 — Animais -->
+    <div class="tipo-block">
+      <div class="tipo-photo" style="background-image: url('https://images.unsplash.com/photo-1474511320723-9a56873867b5?w=900&auto=format&fit=crop&q=80');"></div>
+      <div class="tipo-content">
+        <span class="tipo-number">01 &mdash; Animais</span>
+        <h3>Animais</h3>
+        <p>Desde animais domésticos a vida selvagem — a beleza e o movimento do reino animal.</p>
+      </div>
+    </div>
+    <!-- 02 — Natureza / Paisagem -->
+    <div class="tipo-block">
+      <div class="tipo-photo" style="background-image: url('https://res.cloudinary.com/dpodm97yf/image/upload/v1779014102/photo3jpg_e2ytsb.jpg');"></div>
+      <div class="tipo-content">
+        <span class="tipo-number">02 &mdash; Natureza / Paisagem</span>
+        <h3>Natureza &<br>paisagem</h3>
+        <p>Montanhas, mar, florestas — a grandiosidade da natureza num único enquadramento.</p>
+      </div>
+    </div>
+    <!-- 03 — Macro -->
+    <div class="tipo-block">
+      <div class="tipo-photo" style="background-image: url('https://res.cloudinary.com/dpodm97yf/image/upload/v1778005593/IMG_7598-2_escolhida_xakyvv.jpg');"></div>
+      <div class="tipo-content">
+        <span class="tipo-number">03 &mdash; Macro</span>
+        <h3>Macro</h3>
+        <p>Detalhes muito próximos — insetos, texturas e padrões invisíveis a olho nu.</p>
+      </div>
+    </div>
+    <!-- 04 — Fotografia de Comida -->
+    <div class="tipo-block">
+      <div class="tipo-photo" style="background-image: url('https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=900&auto=format&fit=crop&q=80');"></div>
+      <div class="tipo-content">
+        <span class="tipo-number">04 &mdash; Fotografia de Comida</span>
+        <h3>Fotografia<br>de comida</h3>
+        <p>Pratos e bebidas fotografados para publicidade, redes sociais ou menus.</p>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <p class="footer-label">Trabalho realizado por</p>
+    <div class="footer-names">
+      <span>Bruno Dias</span>
+      <span>Francisco Fernandes</span>
+      <span>Stephanie Machado</span>
+    </div>
+  </footer>
+
+  <button id="scrollTop" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Voltar ao topo">&#8593;</button>
+
+  <script>
+    const btn = document.getElementById('scrollTop');
+    window.addEventListener('scroll', () => {
+      btn.classList.toggle('visible', window.scrollY > 300);
+    });
+  </script>
+
+</body>
+</html>
